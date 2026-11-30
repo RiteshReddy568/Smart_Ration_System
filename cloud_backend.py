@@ -29,9 +29,14 @@ def today() -> str:
 
 
 def connect():
-    url = os.environ.get("DATABASE_URL", "").strip()
+    # Vercel's Supabase integration exposes the connection string using this
+    # name when the project variable prefix is set to DATABASE.
+    url = (
+        os.environ.get("DATABASE_URL", "").strip()
+        or os.environ.get("DATABASE_POSTGRES_URL", "").strip()
+    )
     if not url:
-        raise RuntimeError("DATABASE_URL is not configured. Connect a Postgres database in Vercel.")
+        raise RuntimeError("DATABASE_URL or DATABASE_POSTGRES_URL is not configured. Connect a Postgres database in Vercel.")
     import psycopg
     return psycopg.connect(url)
 

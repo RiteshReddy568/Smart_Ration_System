@@ -14,7 +14,7 @@ In Vercel, choose **Add New → Project**, import the GitHub repository, and dep
 
 ### 3. Connect Postgres
 
-From the Vercel project, open **Storage** or **Marketplace**, add a Postgres provider such as Neon, and copy its connection string. Add it as the `DATABASE_URL` environment variable. The app creates its tables and sample shop data on first use.
+From the Vercel project, open **Storage** or **Marketplace** and connect a Postgres provider. The app accepts `DATABASE_URL`, or `DATABASE_POSTGRES_URL` when using the Vercel Supabase integration with the `DATABASE` prefix. The app creates its tables and sample shop data on first use.
 
 ### 4. Add Production environment variables
 
@@ -22,7 +22,7 @@ In **Project Settings → Environment Variables**, add these for **Production**:
 
 | Name | Value |
 | --- | --- |
-| `DATABASE_URL` | Postgres connection string from the provider |
+| `DATABASE_URL` or `DATABASE_POSTGRES_URL` | Postgres connection string from the provider (the Vercel Supabase integration creates `DATABASE_POSTGRES_URL` with the `DATABASE` prefix) |
 | `SHOPKEEPER_USERNAME` | Username you choose for the shopkeeper |
 | `SHOPKEEPER_PASSWORD` | A strong password you choose |
 | `SESSION_SECRET` | A private random value; generate with `python -c "import secrets; print(secrets.token_urlsafe(48))"` |
