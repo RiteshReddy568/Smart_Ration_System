@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f6f2">
+  <title>Sign in — SmartRation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css"><link rel="stylesheet" href="/static/auth.css">
+</head>
+<body class="login-body">
+  <main class="login-layout">
+    <section class="login-story">
+      <a class="brand login-brand" href="/"><span class="brand-mark">S</span><span><b>smart ration</b><small>SHOP OPERATIONS</small></span></a>
+      <div class="story-copy"><span class="story-pill"><i></i> SHOPKEEPER WORKSPACE</span><h1>Make every<br>distribution day<br><em>run smoother.</em></h1><p>One calm place to organize bookings, guide the queue, and keep your beneficiaries informed.</p><div class="story-stats"><div><b>01</b><span>One shared queue</span></div><div><b>02</b><span>Clear daily operations</span></div><div><b>03</b><span>Access for everyone</span></div></div></div>
+      <div class="story-footer"><span>SmartRation</span><span>Appointment and queue support for PDS collection</span></div>
+      <div class="story-decoration deco-one"></div><div class="story-decoration deco-two"></div>
+    </section>
+    <section class="login-main"><div class="login-card"><div class="login-mobile-brand"><span class="brand-mark">S</span><b>smart ration</b></div><div class="login-eyebrow">WELCOME BACK</div><h2>Sign in to your shop</h2><p class="login-lead">Enter your shopkeeper credentials to continue.</p>
+      <form id="login-form"><label for="username">Username</label><div class="login-input-wrap"><span>♙</span><input id="username" name="username" autocomplete="username" required placeholder="Your username"></div><label for="password">Password</label><div class="login-input-wrap"><span>♧</span><input id="password" name="password" type="password" autocomplete="current-password" required placeholder="Your password"><button type="button" id="toggle-password" aria-label="Show password">Show</button></div><div class="login-error" id="login-error" role="alert"></div><button class="btn btn-primary login-submit" id="login-submit" type="submit">Sign in <span>→</span></button></form>
+      <div class="login-security"><span>▣</span><p>Your shop dashboard is protected. Only authorized shopkeepers can access booking and distribution records.</p></div><div class="login-help">Need access? Contact your system administrator.</div>
+    </div><div class="login-main-footer">© SmartRation <span>•</span> Shop operations</div></section>
+  </main><script src="/static/login.js"></script>
+</body></html>
